@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Sparetext mark: a white speech bubble holding three #237E6D dots. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,32h28a10,10 0,0 1,10 10v16a10,10 0,0 1,-10 10h-16l-10,9v-9h-2a10,10 0,0 1,-10 -10v-16a10,10 0,0 1,10 -10z" />
+    <path
+        android:fillColor="#237E6D"
+        android:pathData="M38.4,50a3.6,3.6 0,1 0,7.2 0a3.6,3.6 0,1 0,-7.2 0zM50.4,50a3.6,3.6 0,1 0,7.2 0a3.6,3.6 0,1 0,-7.2 0zM62.4,50a3.6,3.6 0,1 0,7.2 0a3.6,3.6 0,1 0,-7.2 0z" />
+</vector>
